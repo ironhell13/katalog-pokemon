@@ -1,0 +1,13 @@
+{
+  "env": {
+    "NEXT_PUBLIC_SUPABASE_URL": "@next_public_supabase_url",
+    "NEXT_PUBLIC_SUPABASE_ANON_KEY": "@next_public_supabase_anon_key",
+    "SUPABASE_SERVICE_ROLE_KEY": "@supabase_service_role_key",
+    "VITE_SUPABASE_URL": "@vite_supabase_url",
+    "VITE_SUPABASE_ANON_KEY": "@vite_supabase_anon_key",
+    "VITE_GOOGLE_CLIENT_ID": "@vite_google_client_id",
+    "VITE_GOOGLE_AUTH_PROXY": "@vite_google_auth_proxy",
+    "FULLSTACK_PROJECT_REF": "@fullstack_project_ref",
+    "FULLSTACK_RESTORE_API_URL": "@fullstack_restore_api_url"
+  }
+}
